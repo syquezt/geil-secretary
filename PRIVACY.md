@@ -1,0 +1,2 @@
+Privacy policy: Geil Secretary
+This is a private, single-user application operated by Thomas Geil for his own mail and calendar. It accesses only the Google accounts of its owner and his family. No data is shared with, sold to, or accessible by any third party. Data is processed only on the owner's own server, and access can be revoked at any time at myaccount.google.com/permissions. Contact: syquezt@gmail.com
